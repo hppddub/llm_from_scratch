@@ -2,7 +2,7 @@
 
 llm (i guess a gpt 2-style transformer is more accurate) from scratch to unslopify my brain and learn cs ml ai everything 
 main goals: refresh understanding of transformer architecture, learn python and pytorch
-rules for me: i literally have to write everything from scratch, i will use pytorch to verify my work, i cant use ai to help me ( must read literature by myself )
+rules for me: i literally have to write everything from scratch (except basic arithmetic), i will use pytorch to verify my work, i cant use ai to help me ( must read literature by myself )
 
 ## planning
 
