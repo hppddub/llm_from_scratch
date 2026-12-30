@@ -37,9 +37,9 @@ def scalar_expon(array, scalar):
 
 # scalar natural logarithm
 # take the natural logarithm of each element of an array
-def scalar_ln(array, scalar):
+def scalar_ln(array):
     for i in range(len(array)):
-        array[i] += scalar
+        array[i] = math.log(array[i])
     return array
 
 # scalar exponential
